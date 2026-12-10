@@ -1,0 +1,11 @@
+dbt_project:
+  target: prod
+  outputs:
+    prod:
+      type: bigquery
+      method: service-account
+      project: ecommerce-elt-dw   
+      dataset: staging
+      threads: 4
+      keyfile: "{{ env_var('GOOGLE_APPLICATION_CREDENTIALS') }}"
+      location: US              
