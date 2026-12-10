@@ -1,0 +1,111 @@
+[0m16:37:25.565190 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002980360E510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029801188F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002980600F9D0>]}
+
+
+============================== 16:37:25.570671 | d89a482f-80a2-441e-8cf2-ee16dcd67265 ==============================
+[0m16:37:25.570671 [info ] [MainThread]: Running with dbt=1.12.8
+[0m16:37:25.571293 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\chahb\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt init dbt_project', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m16:37:25.614800 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\chahb\.dbt
+[0m16:37:25.618905 [debug] [MainThread]: Starter project path: C:\Users\chahb\Desktop\ecommerce-elt-bigquery-dbt\.venv\Lib\site-packages\dbt\include\starter_project
+[0m16:37:25.647186 [info ] [MainThread]: Setting up your profile.
+[0m16:40:56.100655 [info ] [MainThread]: Profile dbt_project written to C:\Users\chahb\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m16:40:56.147080 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m16:40:56.148095 [info ] [MainThread]: dbt version: 1.12.8
+[0m16:40:56.148733 [info ] [MainThread]: python version: 3.14.5
+[0m16:40:56.149321 [info ] [MainThread]: python path: C:\Users\chahb\Desktop\ecommerce-elt-bigquery-dbt\.venv\Scripts\python.exe
+[0m16:40:56.149900 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m16:40:56.278983 [info ] [MainThread]: Using profiles dir at C:\Users\chahb\.dbt
+[0m16:40:56.279763 [info ] [MainThread]: Using profiles.yml file at C:\Users\chahb\.dbt\profiles.yml
+[0m16:40:56.280426 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\chahb\Desktop\ecommerce-elt-bigquery-dbt\dbt_project\dbt_project.yml
+[0m16:40:56.281109 [info ] [MainThread]: adapter type: bigquery
+[0m16:40:56.281753 [info ] [MainThread]: adapter version: 1.12.5
+[0m16:40:56.469662 [info ] [MainThread]: Configuration:
+[0m16:40:56.470449 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:40:56.471083 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:40:56.471718 [info ] [MainThread]: Required dependencies:
+[0m16:40:56.472354 [debug] [MainThread]: Executing "git --help"
+[0m16:40:56.585868 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:40:56.586604 [debug] [MainThread]: STDERR: "b''"
+[0m16:40:56.587222 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:40:56.587825 [info ] [MainThread]: Connection:
+[0m16:40:56.588494 [info ] [MainThread]:   method: service-account
+[0m16:40:56.589132 [info ] [MainThread]:   database: ecommerce-elt-dw
+[0m16:40:56.589765 [info ] [MainThread]:   execution_project: ecommerce-elt-dw
+[0m16:40:56.590404 [info ] [MainThread]:   schema: staging 
+[0m16:40:56.591048 [info ] [MainThread]:   location: US
+[0m16:40:56.591651 [info ] [MainThread]:   priority: interactive
+[0m16:40:56.592269 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m16:40:56.592843 [info ] [MainThread]:   reservation: None
+[0m16:40:56.593489 [info ] [MainThread]:   impersonate_service_account: None
+[0m16:40:56.594143 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m16:40:56.594730 [info ] [MainThread]:   job_retries: 1
+[0m16:40:56.595291 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m16:40:56.595857 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m16:40:56.596410 [info ] [MainThread]:   job_link_info_level_log: False
+[0m16:40:56.596961 [info ] [MainThread]:   timeout_seconds: 300
+[0m16:40:56.597515 [info ] [MainThread]:   client_id: None
+[0m16:40:56.598079 [info ] [MainThread]:   token_uri: None
+[0m16:40:56.598620 [info ] [MainThread]:   compute_region: None
+[0m16:40:56.599247 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m16:40:56.599829 [info ] [MainThread]:   gcs_bucket: None
+[0m16:40:56.600388 [info ] [MainThread]:   dataproc_batch: None
+[0m16:40:56.601522 [info ] [MainThread]: Registered adapter: bigquery=1.12.5
+[0m16:40:57.972155 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m16:40:57.972907 [debug] [MainThread]: On debug: select 1 as id
+[0m16:40:57.973968 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:41:00.353049 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=ecommerce-elt-dw&j=bq:US:402a0820-1370-49b2-98d0-d374f00189cf&page=queryresults
+[0m16:41:00.756144 [debug] [MainThread]: SQL status: OK in 0.402 seconds
+[0m16:41:04.619982 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m16:41:04.621976 [info ] [MainThread]: [32mAll checks passed![0m
+[0m16:41:04.623875 [info ] [MainThread]: Your new dbt project "dbt_project" was created!
+Initialized new project in C:\Users\chahb\Desktop\ecommerce-elt-bigquery-dbt\dbt_project\dbt_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:41:04.631470 [debug] [MainThread]: Command `dbt init` succeeded at 16:41:04.630636 after 219.29 seconds
+[0m16:41:04.633378 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m16:41:04.634989 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029817FBBCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029800E99490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029818072E00>]}
+[0m16:41:04.636668 [debug] [MainThread]: Flushing usage events
+[0m16:41:05.434594 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:01:39.940803 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ECFAD2510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ECD658F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED254F9D0>]}
+
+
+============================== 18:01:39.946074 | baf3046e-e9b3-488e-b856-83f0de81e46f ==============================
+[0m18:01:39.946074 [info ] [MainThread]: Running with dbt=1.12.8
+[0m18:01:39.946700 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\chahb\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'logs'}
+[0m18:01:39.947266 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\chahb\Desktop\ecommerce-elt-bigquery-dbt\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:01:39.948232 [debug] [MainThread]: Command `dbt run` failed at 18:01:39.948121 after 0.21 seconds
+[0m18:01:39.948568 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED24AA520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED24DF890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023ED2581590>]}
+[0m18:01:39.948913 [debug] [MainThread]: Flushing usage events
+[0m18:01:40.755998 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m18:02:06.609879 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA800A2510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AAFDBF8F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA82B1F9D0>]}
+
+
+============================== 18:02:06.614797 | 368dff46-b40d-4b4f-84dc-c88f7a712148 ==============================
+[0m18:02:06.614797 [info ] [MainThread]: Running with dbt=1.12.8
+[0m18:02:06.615410 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\chahb\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt test', 'log_path': 'logs'}
+[0m18:02:06.615972 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\chahb\Desktop\ecommerce-elt-bigquery-dbt\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m18:02:06.616928 [debug] [MainThread]: Command `dbt test` failed at 18:02:06.616817 after 0.15 seconds
+[0m18:02:06.617267 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA82A7A520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA82AAF890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002AA82B55590>]}
+[0m18:02:06.617613 [debug] [MainThread]: Flushing usage events
+[0m18:02:07.317874 [debug] [MainThread]: An error was encountered while trying to flush usage events
